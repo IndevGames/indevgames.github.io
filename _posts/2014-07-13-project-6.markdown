@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "State of Survival: Zombie Game"
+card-contribution: Melee combat · Axe recall
 modal-id: 6
 date: 2014-07-13
 img: stateofsurvival.png

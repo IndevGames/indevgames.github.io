@@ -113,7 +113,7 @@
       <div class="portfolio-page" id="portfolio-page-container">
         {% for post in site.posts %}
         <div class="portfolio-flex-item portfolio-item">
-          <a href="#portfolioModal-{{ post.modal-id }}" class="portfolio-link" data-toggle="modal" aria-label="View {{ post.title | escape }}">
+          <a href="#portfolioModal-{{ post.modal-id }}" class="portfolio-link" data-toggle="modal" aria-label="View {{ post.title | escape }}"{% if post.card-contribution %} aria-describedby="project-contribution-{{ post.modal-id }}"{% endif %}>
             <div class="caption">
               <div class="caption-content">
                 <i class="fa fa-search-plus fa-3x"></i>
@@ -122,6 +122,9 @@
             <img src="img/portfolio/{{ post.img }}" class="img-responsive" alt="{{ post.alt }}">
           </a>
           <h3 class="portfolio-project-title">{{ post.title | escape }}</h3>
+          {% if post.card-contribution %}
+          <p class="portfolio-project-contribution" id="project-contribution-{{ post.modal-id }}">{{ post.card-contribution | escape }}</p>
+          {% endif %}
         </div>
         {% endfor %}
       </div>

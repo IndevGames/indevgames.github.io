@@ -21,6 +21,15 @@
   text-transform: none;
 }
 
+#portfolio .portfolio-project-contribution {
+  margin: 6px 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+  color: #596575;
+  overflow-wrap: break-word;
+}
+
 #portfolio .caption {
   position: absolute;
   inset: 0;
@@ -311,6 +320,10 @@
 @media (max-width: 480px) {
   #portfolio .portfolio-project-title {
     font-size: 12px;
+  }
+
+  #portfolio .portfolio-project-contribution {
+    font-size: 13px;
   }
 
   .modal-body .project-meta {

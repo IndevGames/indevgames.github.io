@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Mogaland
+card-contribution: Map integration · Optimization
 modal-id: 2
 date: 2014-07-17
 img: mogaland.png

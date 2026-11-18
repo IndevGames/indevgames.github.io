@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Real Car Racing: Fun Adventure"
+card-contribution: Vehicle systems · Map mechanics
 modal-id: 7
 date: 2014-07-12
 img: realcarracing.png

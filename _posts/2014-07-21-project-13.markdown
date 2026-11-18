@@ -1,6 +1,7 @@
 ---
 layout: default
 title: ColdBlood
+card-contribution: Gameplay systems · Animator combos
 modal-id: 13
 date: 2014-07-21
 img: coldblood.jpg
