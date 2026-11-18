@@ -13,6 +13,11 @@
       <div class="row">
         <div class="col-lg-8 col-lg-offset-2">
           <div class="modal-body">
+            {% if post.featured-label %}
+            <div class="project-featured">
+              <span class="project-featured-badge"><strong>Featured</strong><span class="project-featured-separator" aria-hidden="true">·</span><span>{{ post.featured-label | escape }}</span></span>
+            </div>
+            {% endif %}
             <h2 id="project-title-{{ post.modal-id }}">{{ post.title | escape }}</h2>
             <hr class="star-primary">
             <dl class="project-meta">

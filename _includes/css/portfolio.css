@@ -30,6 +30,35 @@
   overflow-wrap: break-word;
 }
 
+.project-featured {
+  margin: 0 0 16px;
+  text-align: center;
+}
+
+#portfolio .project-featured {
+  margin: 10px 0 0;
+}
+
+.project-featured-badge {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 2px 6px;
+  max-width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #efd69a;
+  border-radius: 6px;
+  background: #fff4d8;
+  color: #735018;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.project-featured-badge > span {
+  white-space: nowrap;
+}
+
 #portfolio .caption {
   position: absolute;
   inset: 0;
@@ -322,6 +351,18 @@
 }
 
 @media (max-width: 480px) {
+  #portfolio .project-featured-badge {
+    font-size: 11px;
+  }
+
+  #portfolio .project-featured-badge strong {
+    flex-basis: 100%;
+  }
+
+  #portfolio .project-featured-separator {
+    display: none;
+  }
+
   #portfolio .portfolio-project-title {
     font-size: 14px;
   }
