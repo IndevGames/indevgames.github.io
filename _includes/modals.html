@@ -1,7 +1,7 @@
 <!-- Portfolio Modals -->
 {% for post in site.posts %}
 <div class="portfolio-modal modal fade" id="portfolioModal-{{ post.modal-id }}" tabindex="-1" role="dialog"
-  aria-hidden="true">
+  aria-labelledby="project-title-{{ post.modal-id }}" aria-hidden="true">
   <div class="modal-content">
     <div class="close-modal" data-dismiss="modal">
       <div class="lr">
@@ -13,29 +13,90 @@
       <div class="row">
         <div class="col-lg-8 col-lg-offset-2">
           <div class="modal-body">
-            <h2>{{ post.title }}</h2>
+            <h2 id="project-title-{{ post.modal-id }}">{{ post.title | escape }}</h2>
             <hr class="star-primary">
-            <img src="img/portfolio/{{ post.img }}" class="img-responsive img-centered" alt="{{ post.alt }}">
-            {% if post.description %}
-            <p>{{ post.description | markdownify }}</p>
-            {% endif %}
-            <ul class="list-inline item-details">
+            <dl class="project-meta">
+              {% if post.role %}
+              <div><dt>My role</dt><dd>{{ post.role | escape }}</dd></div>
+              {% endif %}
               {% if post.client %}
-              <li>Client:
-                <strong>{{ post.client }}</strong>
-              </li>
+              <div><dt>{{ post.credit-label | default: 'Client / studio' | escape }}</dt><dd>{{ post.client | escape }}</dd></div>
               {% endif %}
               {% if post.project-date %}
-              <li>Date:
-                <strong>{{ post.project-date }}</strong>
-              </li>
+              <div><dt>Project date</dt><dd>{{ post.project-date | escape }}</dd></div>
               {% endif %}
-              {% if post.category %}
-              <li>Service:
-                <strong>{{ post.category }}</strong>
-              </li>
+            </dl>
+            {% if post.summary %}
+            <p class="project-summary">{{ post.summary | escape }}</p>
+            {% endif %}
+
+            {% if post.video-url %}
+            <div class="project-showcase">
+              <h3>{{ post.video-title | default: 'Gameplay Showcase' | escape }}</h3>
+              <a class="project-video" href="{{ post.video-url | escape }}" target="_blank" rel="noopener noreferrer"
+                aria-label="{{ post.video-cta | default: 'Watch Gameplay' | escape }}: {{ post.title | escape }} (opens on YouTube in a new tab)">
+                <span class="project-video-preview">
+                  <img src="https://img.youtube.com/vi/{{ post.video-id }}/maxresdefault.jpg" width="1280" height="720"
+                    alt="{{ post.title | escape }} gameplay preview" loading="lazy">
+                  <span class="project-video-play" aria-hidden="true"><i class="fa fa-play"></i></span>
+                </span>
+                <span class="project-video-cta">{{ post.video-cta | default: 'Watch Gameplay' | escape }} <i class="fa fa-external-link" aria-hidden="true"></i></span>
+              </a>
+              {% if post.video-caption %}
+              <p class="project-video-caption">{{ post.video-caption | escape }}</p>
               {% endif %}
-            </ul>
+            </div>
+            {% else %}
+            <img src="img/portfolio/{{ post.img }}" class="img-responsive img-centered" alt="{{ post.alt }}">
+            {% endif %}
+
+            {% if post.contributions %}
+            <div class="project-contributions">
+              <h3>My Contribution</h3>
+              <ul>
+                {% for contribution in post.contributions %}
+                <li>{{ contribution | escape }}</li>
+                {% endfor %}
+              </ul>
+            </div>
+            {% endif %}
+
+            {% if post.challenge and post.solution %}
+            <div class="project-challenge">
+              <h3>Technical Challenge</h3>
+              <p><strong>Challenge:</strong> {{ post.challenge | escape }}</p>
+              <p><strong>Solution:</strong> {{ post.solution | escape }}</p>
+            </div>
+            {% endif %}
+
+            {% if post.description %}
+            <div class="project-description">
+              <h3>Project Overview</h3>
+              {{ post.description | markdownify }}
+            </div>
+            {% endif %}
+
+            {% if post.google-play-url or post.app-store-url %}
+            <div class="project-downloads">
+              <h3>Play the Game</h3>
+              <div class="store-badges">
+                {% if post.google-play-url %}
+                <a href="{{ post.google-play-url | escape }}" target="_blank" rel="noopener noreferrer" class="store-badge store-badge-google-play">
+                  <img src="assets/badges/google-play.png" width="646" height="250" alt="Get {{ post.title | escape }} on Google Play" loading="lazy">
+                </a>
+                {% endif %}
+                {% if post.app-store-url %}
+                <a href="{{ post.app-store-url | escape }}" target="_blank" rel="noopener noreferrer" class="store-badge">
+                  <img src="assets/badges/app-store.svg" alt="Download {{ post.title | escape }} on the App Store" loading="lazy">
+                </a>
+                {% endif %}
+              </div>
+            </div>
+            {% endif %}
+
+            {% if post.category %}
+            <p class="project-service">{{ post.category | escape }}</p>
+            {% endif %}
             <button type="button" class="btn btn-default" data-dismiss="modal"><i class="fa fa-times"></i>
               Close</button>
           </div>

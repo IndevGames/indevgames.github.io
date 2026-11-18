@@ -1,5 +1,6 @@
 ---
 layout: default
+title: Student Learning App
 modal-id: 4
 date: 2014-07-15
 img: studentlearning.png
@@ -7,48 +8,18 @@ alt: Student Learning App Thumbnail
 project-date: May 2025
 client: GCS (USA Client)
 category: App Development
+role: Unity Developer
+summary: "An education app connecting teachers and students through assignments, messaging, and shared progress data."
+contributions:
+  - "Built teacher and student workflows, including subject creation and enrollment using subject codes."
+  - "Implemented structured assignments and submission tracking with answer results, timestamps, and performance summaries."
+  - "Connected teacher feedback and student dashboards through in-app messaging."
+video-url: "https://youtu.be/AEPs5MtRjMw"
+video-id: AEPs5MtRjMw
+video-title: App Showcase
+video-cta: Watch App Demo
 description: |
-  ### 🎓 Student Learning App  
+  Developed for **Game Creation Studio**, a U.S.-based client, this app uses **Unity**, **C#**, and **PlayFab** for authentication, cloud data storage, and synchronization between teacher and student accounts.
 
-  *Student Learning* is a comprehensive **education and assignment management app** developed for a **U.S.-based client (Game Creation Studio)**. The app bridges communication between **teachers and students** using an intuitive PlayFab-powered backend with seamless cloud data synchronization.
-
-  The platform supports two user roles — **Teacher** and **Student**, each with their own dedicated workflow and tools:
-
-  <div style="text-align:left; margin: 10px 0;">
-  • 👩‍🏫 **Teacher Mode:** Teachers can create multiple subjects, each with unique **subject codes**. They can view students enrolled in their classes, monitor progress, and check submission details for every unit and assignment.<br>
-  • 👨‍🎓 **Student Mode:** Students can log in, enroll using the **teacher name** and **subject code**, and complete assignments in structured sequences.<br>
-  • 🧩 **Assignment Structure:** Each subject contains **20 units**, every unit has **20 assignments**, and each assignment includes **30 questions** — designed for progressive learning.<br>
-  • 📬 **Messaging System:** Enables teachers and students to communicate directly. Teachers can send feedback such as *“Needs improvement”*, and students receive messages in their app dashboard.<br>
-  • ⏱️ **Detailed Submission Tracking:** Teachers can view which questions were answered correctly or incorrectly, along with **submission date, time, and performance summary**.<br>
-  </div>
-
-  This project showcases my experience in **PlayFab integration**, **user authentication systems**, **cloud-based data storage**, and **interactive education platform design**. The result is a full-featured learning ecosystem that simplifies remote teaching and student performance tracking.
-
-  ---
-
-  #### 🏢 Developed for  
-  <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; margin-bottom:10px;">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Default_thumbnail.jpg" width="160" alt="Game Creation Studio Logo">
-    <p style="margin-top:8px; font-weight:600;">
-      <a href="#" style="color:inherit; text-decoration:none;">Game Creation Studio (USA)</a>
-    </p>
-  </div>
-
-
-
-  ---
-
-  #### 🧠 Key Technologies Used  
-  <div style="text-align:center;">
-    <p>Unity Engine • PlayFab Cloud Services • C# Scripting • Data Management • Firebase Messaging</p>
-  </div>
-
-  ---
-
-  #### 🎥 App Showcase  
-  <div style="text-align:center;">
-    <a href="https://youtu.be/AEPs5MtRjMw" target="_blank" class="youtube-thumb">
-      <img src="https://img.youtube.com/vi/AEPs5MtRjMw/maxresdefault.jpg" alt="Student Learning App Video Thumbnail">
-    </a>
-  </div>
+  Each subject contains **20 units**, with **20 assignments per unit** and **30 questions per assignment**. Teachers can review submissions and monitor progress across this structured learning sequence.
 ---

@@ -1,52 +1,26 @@
 ---
 layout: default
+title: "Real Car Racing: Fun Adventure"
 modal-id: 7
 date: 2014-07-12
 img: realcarracing.png
 alt: Real Car Racing Thumbnail
 project-date: September 2023
-client: Indev Games 
+client: Indev Games
 category: Game Development
+role: Unity Developer
+summary: A single-player and multiplayer racing game with physics-based handling and four maps built around different driving challenges.
+contributions:
+  - Built racing gameplay around the RCC vehicle system for single-player and multiplayer modes.
+  - Implemented coin collection, teleport portals, spike obstacles, and player-triggered ramps across four maps.
+  - Integrated in-app purchases and AppLovin/AdMob ad delivery with fallback between networks.
+video-url: "https://www.youtube.com/watch?v=iGjI_BL-yfc&t=28s"
+video-id: iGjI_BL-yfc
+video-title: Gameplay Showcase
+video-cta: Watch Gameplay
+app-store-url: "https://apps.apple.com/us/app/real-car-racing-fun-adventure/id6502670258"
 description: |
-  ### 🚗 Real Car Racing: Fun Adventure  
+  Each map introduces a different way to interact with the car and track. Players collect coins, drive through teleport portals, avoid spikes, and collect ramps that can be deployed with a dedicated button. New maps unlock as the player levels up.
 
-  *Real Car Racing: Fun Adventure* is a thrilling **multiplayer and single-player racing game** built with the powerful RCC system. It combines exciting physics-based car handling with creative map mechanics that evolve as players progress through levels.
-
-  The game features **four unique maps**, each unlocking as players level up — and every map introduces a special gameplay twist:
-
-  <div style="text-align:left; margin: 10px 0;">
-  • 💰 **Map 1 – Coin Rush:** Players collect coins scattered throughout the track.<br>
-  • 🌀 **Map 2 – Portal Run:** Teleport through start and end portals to skip sections of the race.<br>
-  • ⚠️ **Map 3 – Spike Zone:** Avoid road spikes that slow you down and challenge your control.<br>
-  • 🚀 **Map 4 – Ramp Boost:** Collect ramps and activate the **Ramp Button** to spawn a ramp that launches your car forward for a high-speed leap!<br>
-  </div>
-
-  The game also includes **in-app purchases** and a **smart ad system** integrating both **AppLovin** and **AdMob** — ensuring smooth ad serving and better revenue performance. If one ad network fails to load due to excessive requests, the other automatically takes over.
-
-  ---
-
-  #### 🏢 Developed at  
-  <div style="text-align:center; margin-bottom:10px;">
-    <a href="https://play.google.com/store/apps/dev?id=5098086919552643266&hl=en" target="_blank">
-      <img src="https://play-lh.googleusercontent.com/5xfRPBKIeOt3OZwOoTTY-m9i1U3lW26WVxaXS1yHP7Oung5V0_kwHP2bDorunyuYPw=w3840-h2160" width="260" alt="Skylab Studios Logo">
-    </a>
-  </div>
-
-  ---
-
-  #### 📱 Available on Google Play  
-  <div style="text-align:center;">
-    <a href="https://play.google.com/store/apps/details?id=com.SkylabStudios.CarRacing&hl=en" target="_blank" class="store-badge">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play">
-    </a>
-  </div>
-
-  ---
-
-  #### 🎥 Gameplay Video  
-  <div style="text-align:center;">
-    <a href="https://www.youtube.com/watch?v=iGjI_BL-yfc&t=28s" target="_blank" class="youtube-thumb">
-      <img src="https://img.youtube.com/vi/iGjI_BL-yfc/maxresdefault.jpg" alt="Real Car Racing Gameplay Thumbnail">
-    </a>
-  </div>
+  Alongside the driving systems, the project includes a fallback between **AppLovin** and **AdMob**: when one network cannot load an ad, the other takes over.
 ---

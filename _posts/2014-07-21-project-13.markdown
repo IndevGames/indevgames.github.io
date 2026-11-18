@@ -6,36 +6,22 @@ date: 2014-07-21
 img: coldblood.jpg
 alt: ColdBlood game artwork featuring a white-haired action hero against an orange city backdrop
 client: IndevGames
+credit-label: Published by
 category: Game Development
+role: Unity Developer
+summary: A mobile action game I developed entirely from scratch and published under my own account, IndevGames.
+contributions:
+  - Developed the core gameplay and combat systems from the ground up.
+  - Worked extensively with the Unity Animator to synchronize animation states, transitions, and chained attacks.
+  - Refined attack timing and combo flow to create smooth, punchy, juicy combat.
+video-url: "https://youtu.be/tdFkzjJERAc?si=QRXhZAlv4d12lyNk"
+video-id: tdFkzjJERAc
+video-title: Official Gameplay Trailer
+video-cta: Watch Trailer
+google-play-url: "https://play.google.com/store/apps/details?id=com.indevgames.coldblood&pcampaignid=web_share"
+app-store-url: "https://apps.apple.com/app/id6805293092"
 description: |
-  I developed **ColdBlood** entirely from scratch and published it under my own account, **IndevGames**. This independent project is available on **Android and iOS**.
+  **ColdBlood** is my independent release for **Android and iOS**. A major focus was bringing gameplay logic and animation together so that combat sequences feel fluid and responsive.
 
-  My work focused on building the **gameplay and combat systems**, with particular attention to the **Unity Animator**. I brought gameplay logic and animation together to create fluid combos and responsive, satisfying combat.
-
-  #### Gameplay & Animation Work
-  - **Gameplay systems:** Developed the core gameplay and combat logic from the ground up.
-  - **Animator & combo synchronization:** Worked extensively on animation states, transitions, and timing to keep chained attacks in sync with the combat system.
-  - **Juicy combat feel:** Refined attack timing and the flow between moves to make combos feel smooth, punchy, and satisfying to execute.
-
-  ---
-
-  #### Available on Google Play and the App Store
-  <div class="store-badges">
-    <a href="https://play.google.com/store/apps/details?id=com.indevgames.coldblood&amp;pcampaignid=web_share" target="_blank" rel="noopener noreferrer" class="store-badge store-badge-google-play">
-      <img src="assets/badges/google-play.png" width="646" height="250" alt="Get ColdBlood on Google Play" loading="lazy">
-    </a>
-    <a href="https://apps.apple.com/app/id6805293092" target="_blank" rel="noopener noreferrer" class="store-badge">
-      <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download ColdBlood on the App Store" loading="lazy">
-    </a>
-  </div>
-
-  ---
-
-  #### Official Gameplay Trailer
-  <div style="text-align:center;">
-    <a href="https://youtu.be/tdFkzjJERAc?si=QRXhZAlv4d12lyNk" target="_blank" rel="noopener noreferrer" class="youtube-thumb">
-      <img src="https://img.youtube.com/vi/tdFkzjJERAc/maxresdefault.jpg" alt="Watch the official ColdBlood gameplay trailer on YouTube" loading="lazy">
-      Watch the ColdBlood trailer on YouTube
-    </a>
-  </div>
+  My Animator work focused on how attacks connect: synchronizing combo sequences, refining transitions, and tuning the timing between moves to make each exchange satisfying to execute.
 ---

@@ -1,55 +1,25 @@
 ---
 layout: default
+title: Mogaland
 modal-id: 2
 date: 2014-07-17
 img: mogaland.png
-alt: image-alt
+alt: Mogaland educational adventure game artwork
 project-date: June 2021
 client: Aptech Media
 category: Game Development
+role: Unity Developer
+summary: "An educational adventure game that I helped expand and maintain with an international client team."
+contributions:
+  - "Integrated a new map area with dynamic interactions."
+  - "Resolved gameplay and UI issues reported by QA and the client team."
+  - "Optimized asset loading and performance while adding client-requested features."
+video-url: "https://www.youtube.com/watch?v=dVZ3ryEueW4"
+video-id: dVZ3ryEueW4
+video-title: Gameplay Showcase
+video-cta: Watch Gameplay
 description: |
-  ### 🌍 Mogaland  
+  I worked on Mogaland at **Aptech Media**, collaborating with a multidisciplinary team and a client based in Germany.
 
-  *Mogaland* is an educational adventure game developed in collaboration with an international client team based in Germany. I contributed to this project during my time at **[Aptech Media](https://aptechmedia.com)**, where I was part of a multidisciplinary team responsible for expanding and maintaining the game.
-
-  My main tasks involved integrating a **new map area**, fixing gameplay bugs, and optimizing performance for a smoother and more engaging experience.  
-
-  The workflow was highly collaborative — tasks were tracked in **Jira**, progress was managed via **GitHub**, and each code update was reviewed and merged by our team lead to maintain consistency and quality.
-
-  <div style="text-align:left; margin: 10px 0;">
-  • 🌍 Implemented a new map with dynamic interactions and optimized asset loading.<br>
-  • 🧩 Fixed gameplay and UI bugs reported by QA and the client team.<br>
-  • 🔧 Integrated new client-requested features and refined existing systems.<br>
-  • 🤝 Collaborated closely with the Germany-based client for updates and feedback.<br>
-  • 🧰 Worked within Agile sprints using Jira and Git version control.<br>
-  </div>
-
-  This project strengthened my expertise in **team collaboration**, **client communication**, and **large-scale Unity development** workflows.
-
-  ---
-
-  #### 🏢 Developed at  
-  <div style="text-align:center; margin-bottom:10px;">
-    <a href="https://aptechmedia.com" target="_blank">
-      <img src="https://aptechmedia.com/static/media/logo.656039e088878c7a1e2f.png" width="160" alt="Aptech Media Logo">
-    </a>
-  </div>
-
-  ---
-
-  #### 📱 Available on Google Play  
-  <div style="text-align:center;">
-  <a href="https://play.google.com/store/search?q=Mogaland&c=apps&hl=en" target="_blank" class="store-badge">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play">
-  </a>
-  </div>
-
-  ---
-
-  #### 🎥 Gameplay Video  
-  <div style="text-align:center;">
-  <a href="https://www.youtube.com/watch?v=dVZ3ryEueW4" target="_blank" class="youtube-thumb">
-    <img src="https://img.youtube.com/vi/dVZ3ryEueW4/maxresdefault.jpg" alt="Mogaland Gameplay Thumbnail">
-  </a>
-  </div>
+  Development followed Agile sprints: tasks were tracked in **Jira**, code was managed through **GitHub**, and updates were reviewed and merged by the team lead. Regular client feedback guided the work on new features and existing systems.
 ---
