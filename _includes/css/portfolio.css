@@ -158,6 +158,28 @@
   transform: scale(1.05);
 }
 
+/* Store badges displayed together share a height and keep their proportions. */
+.modal-body .store-badges {
+  --store-badge-height: 60px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin: 25px 0 55px;
+}
+
+.modal-body .store-badges a.store-badge img {
+  width: auto;
+  height: var(--store-badge-height);
+  margin: 0;
+}
+
+.modal-body .store-badges a.store-badge-google-play img {
+  /* Google's official 646 x 250 PNG has 41px of clear space above and below. */
+  height: calc(var(--store-badge-height) * 250 / 168);
+}
+
 /* Project meta info centering */
 .portfolio-modal .modal-body .list-inline,
 .portfolio-modal .modal-body .project-details {
