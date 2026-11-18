@@ -33,15 +33,16 @@
   opacity: 1;            /* fade-in effect */
 }
 
-/* --- Mobile adjustments (still 3 columns for uniformity) --- */
+/* --- Two columns on mobile for readable titles and contribution lines --- */
 @media (max-width: 768px) {
   .portfolio-item {
-    flex: 0 0 calc(33.333% - 10px);
-    max-width: calc(33.333% - 10px);
+    flex: 0 0 calc(50% - 7px);
+    max-width: calc(50% - 7px);
+    min-width: 0;
   }
 
   .portfolio-page {
-    gap: 10px;
+    gap: 14px;
   }
 
   .portfolio-item img {
@@ -140,7 +141,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const posts = Array.from(document.querySelectorAll("#portfolio-posts .portfolio-item"));
   const pageContainer = document.getElementById("portfolio-page-container");
   const pagination = document.getElementById("pagination");
-  const perPage = 6; // 3 columns x 2 rows
+  const perPage = 6; // 3 columns x 2 rows on desktop; 2 columns x 3 rows on mobile
   const total = posts.length;
   const totalPages = Math.ceil(total / perPage);
   let currentPage = 1;
