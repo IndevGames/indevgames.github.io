@@ -36,8 +36,13 @@
               <a class="project-video" href="{{ post.video-url | escape }}" target="_blank" rel="noopener noreferrer"
                 aria-label="{{ post.video-cta | default: 'Watch Gameplay' | escape }}: {{ post.title | escape }} (opens on YouTube in a new tab)">
                 <span class="project-video-preview">
+                  {% if post.video-poster %}
+                  <img class="project-video-artwork" src="img/portfolio/{{ post.video-poster | escape }}" width="900" height="650"
+                    alt="{{ post.alt | escape }}" loading="lazy">
+                  {% else %}
                   <img src="https://img.youtube.com/vi/{{ post.video-id }}/maxresdefault.jpg" width="1280" height="720"
                     alt="{{ post.title | escape }} gameplay preview" loading="lazy">
+                  {% endif %}
                   <span class="project-video-play" aria-hidden="true"><i class="fa fa-play"></i></span>
                 </span>
                 <span class="project-video-cta">{{ post.video-cta | default: 'Watch Gameplay' | escape }} <i class="fa fa-external-link" aria-hidden="true"></i></span>

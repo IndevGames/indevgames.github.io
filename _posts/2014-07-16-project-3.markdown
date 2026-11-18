@@ -4,8 +4,9 @@ title: "Sword Fight: Life of a Gladiator"
 card-contribution: Combat AI · Cinematic executions
 modal-id: 3
 date: 2014-07-16
-img: swordfight.png
-alt: Life of a Gladiator
+img: swordfight-v2.jpg
+alt: Illustrated Life of a Gladiator cover with a red-armored fighter in a stone arena
+video-poster: swordfight-v2.jpg
 project-date: September 2022
 client: Aptech Media
 category: Game Development

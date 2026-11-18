@@ -4,8 +4,9 @@ title: Mogaland
 card-contribution: Map integration · Optimization
 modal-id: 2
 date: 2014-07-17
-img: mogaland.png
-alt: Mogaland educational adventure game artwork
+img: mogaland-v2.jpg
+alt: Illustrated Mogaland cover with an explorer and financial learning cards
+video-poster: mogaland-v2.jpg
 project-date: June 2021
 client: Aptech Media
 category: Game Development

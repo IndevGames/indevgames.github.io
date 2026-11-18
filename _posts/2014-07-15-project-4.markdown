@@ -4,8 +4,9 @@ title: Student Learning App
 card-contribution: PlayFab · Learning workflows
 modal-id: 4
 date: 2014-07-15
-img: studentlearning.png
-alt: Student Learning App Thumbnail
+img: studentlearning-v2.jpg
+alt: Illustrated Student Learning cover with assignments, feedback, and student profiles
+video-poster: studentlearning-v2.jpg
 project-date: May 2025
 client: GCS (USA Client)
 category: App Development

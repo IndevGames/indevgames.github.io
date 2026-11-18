@@ -253,6 +253,10 @@
   border-radius: 0;
 }
 
+.modal-body .project-video img.project-video-artwork {
+  aspect-ratio: auto;
+}
+
 .modal-body .project-video:hover img {
   transform: none;
 }

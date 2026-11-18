@@ -4,8 +4,9 @@ title: Ball Hope
 card-contribution: Arcade physics · Leaderboards
 modal-id: 5
 date: 2014-07-14
-img: ballhope.png
-alt: Ball Hope Thumbnail
+img: ballhope-v2.jpg
+alt: Illustrated Ball Hope cover with a silver-and-gold basketball entering a hoop
+video-poster: ballhope-v2.jpg
 project-date: June 2025
 client: GCS (USA Client)
 category: Game Development

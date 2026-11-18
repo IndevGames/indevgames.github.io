@@ -4,8 +4,9 @@ title: "Tic Tac Toe – Interactive Large-Screen Edition"
 card-contribution: Custom input · Interactive displays
 modal-id: 9
 date: 2014-07-10
-img: tictactoe.png
-alt: Tic Tac Toe Thumbnail
+img: tictactoe-v2.jpg
+alt: Illustrated Tic Tac Toe cover with a cyan-and-orange board on an interactive display
+video-poster: tictactoe-v2.jpg
 project-date: October 2023
 client: Aptech Media
 category: Game Development
