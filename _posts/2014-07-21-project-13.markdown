@@ -6,6 +6,7 @@ card-contribution: Gameplay systems · Animator combos
 modal-id: 13
 date: 2014-07-21
 img: coldblood.jpg
+share-img: coldblood-share.jpg
 alt: ColdBlood game artwork featuring a white-haired action hero against an orange city backdrop
 client: IndevGames
 credit-label: Published by
