@@ -31,6 +31,63 @@ header .intro-text .skills {
   font-weight: 300;
 }
 
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin: 28px auto 0;
+}
+
+header .hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 12px 22px;
+  border: 2px solid #fff;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: normal;
+  text-decoration: none;
+}
+
+header .hero-button-primary {
+  background: #fff;
+  color: #{{ site.color.secondary-dark }};
+}
+
+header .hero-button-primary:hover {
+  background: #eaf3ff;
+  color: #{{ site.color.secondary-dark }};
+}
+
+header .hero-button-secondary {
+  background: rgba(0, 0, 0, .18);
+  color: #fff;
+}
+
+header .hero-button-secondary:hover {
+  background: rgba(0, 0, 0, .3);
+  color: #fff;
+}
+
+header .hero-button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 4px;
+  box-shadow: 0 0 0 4px #{{ site.color.secondary-dark }};
+}
+
+@media (max-width: 480px) {
+  .hero-actions {
+    flex-direction: column;
+    max-width: 280px;
+  }
+}
+
 /* Desktop scaling (ORIGINAL VALUES) */
 @media (min-width: 768px) {
   header .container {
