@@ -4,7 +4,8 @@ title: "Real Car Racing: Fun Adventure"
 card-contribution: Vehicle systems · Map mechanics
 modal-id: 7
 date: 2014-07-12
-img: realcarracing.png
+img: realcarracing.jpg
+video-poster: realcarracing.jpg
 alt: Real Car Racing Thumbnail
 project-date: September 2023
 client: Indev Games

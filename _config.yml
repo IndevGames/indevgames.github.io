@@ -35,7 +35,7 @@ footer:
   copyright: Muhammad Adil ©
   location: Islamabad, Pakistan
   social: Find Me Online
-  credits: Designed using the Freelancer Jekyll Theme
+  credits: About This Site
 
 
 # Social networks usernames (many more available: google-plus, flickr, dribbble, pinterest, instagram, tumblr, linkedin, etc.)
@@ -56,7 +56,6 @@ social:
 
 # Postal address (add as many lines as necessary)
 address:
-  - line: Islamabad, Pakistan
   - line: Open to remote & international opportunities
 
 # Credits content

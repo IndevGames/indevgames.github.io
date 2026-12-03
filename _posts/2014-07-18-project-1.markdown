@@ -4,7 +4,7 @@ title: "Super Hero: Justice War League"
 card-contribution: Movement abilities · Combat AI
 modal-id: 1
 date: 2014-07-18
-img: superhero.png
+img: superhero.jpg
 alt: "Super Hero: Justice War League game artwork"
 project-date: Dec 2019
 client: Metal Heart Studio

@@ -4,7 +4,7 @@ title: "State of Survival: Zombie Game"
 card-contribution: Melee combat · Axe recall
 modal-id: 6
 date: 2014-07-13
-img: stateofsurvival.png
+img: stateofsurvival.jpg
 alt: State of Survival Zombie Game Thumbnail
 project-date: October 2024
 client: Indev Games
